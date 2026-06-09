@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- 顶部用户卡片 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:background="@drawable/bg_profile_header"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <ImageView
+                android:id="@+id/ivAvatar"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:background="@drawable/bg_circle_white"
+                android:clipToOutline="true"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_default_avatar" />
+
+            <TextView
+                android:id="@+id/tvNickname"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="用户昵称"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvPoints"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="积分：0"
+                android:textColor="#CCFFFFFF"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <!-- 菜单列表 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="16dp"
+            android:background="@android:color/white"
+            android:orientation="vertical"
+            android:padding="8dp">
+
+            <TextView
+                android:id="@+id/tvFavorites"
+                style="@style/ProfileMenuItem"
+                android:drawableStart="@drawable/ic_favorite"
+                android:text="我的收藏" />
+
+            <View style="@style/Divider" />
+
+            <TextView
+                android:id="@+id/tvBookings"
+                style="@style/ProfileMenuItem"
+                android:drawableStart="@drawable/ic_ticket"
+                android:text="观赛预约" />
+
+            <View style="@style/Divider" />
+
+            <TextView
+                android:id="@+id/tvNotifications"
+                style="@style/ProfileMenuItem"
+                android:drawableStart="@drawable/ic_notification"
+                android:text="消息通知" />
+
+            <View style="@style/Divider" />
+
+            <TextView
+                android:id="@+id/tvSettings"
+                style="@style/ProfileMenuItem"
+                android:drawableStart="@drawable/ic_settings"
+                android:text="设置" />
+
+            <View style="@style/Divider" />
+
+            <TextView
+                android:id="@+id/tvLogout"
+                style="@style/ProfileMenuItem"
+                android:drawableStart="@drawable/ic_logout"
+                android:text="退出登录"
+                android:textColor="#F44336" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

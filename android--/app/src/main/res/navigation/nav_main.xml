@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_main"
+    app:startDestination="@id/nav_home">
+
+    <fragment android:id="@+id/nav_home" android:name="com.zjyc.cqs.feature.home.ui.HomeFragment" android:label="首页" />
+    <fragment android:id="@+id/nav_schedule" android:name="com.zjyc.cqs.feature.schedule.ui.ScheduleFragment" android:label="赛程" />
+    <fragment android:id="@+id/nav_map" android:name="com.zjyc.cqs.feature.map.ui.MapFragment" android:label="地图" />
+    <fragment android:id="@+id/nav_rank" android:name="com.zjyc.cqs.feature.rank.ui.RankFragment" android:label="排行榜" />
+    <fragment android:id="@+id/nav_profile" android:name="com.zjyc.cqs.feature.profile.ui.ProfileFragment" android:label="我的" />
+</navigation>

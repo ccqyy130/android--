@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">吴越赛讯</string>
+    <string name="nav_home">首页</string>
+    <string name="nav_schedule">赛程</string>
+    <string name="nav_map">地图</string>
+    <string name="nav_rank">排行榜</string>
+    <string name="nav_profile">我的</string>
+</resources>

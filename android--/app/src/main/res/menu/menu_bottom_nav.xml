@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_home" android:title="首页" android:icon="@android:drawable/ic_menu_today" />
+    <item android:id="@+id/nav_schedule" android:title="赛程" android:icon="@android:drawable/ic_menu_agenda" />
+    <item android:id="@+id/nav_map" android:title="地图" android:icon="@android:drawable/ic_menu_mapmode" />
+    <item android:id="@+id/nav_rank" android:title="排行榜" android:icon="@android:drawable/ic_menu_sort_by_size" />
+    <item android:id="@+id/nav_profile" android:title="我的" android:icon="@android:drawable/ic_menu_myplaces" />
+</menu>
